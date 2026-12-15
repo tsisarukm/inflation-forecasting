@@ -1,18 +1,11 @@
 # Inflation Forecasting
 
-**Macroeconomics coursework · 2024–2025**  
-**Team:** Smeshkova, Tsisaruk and Pakholkova
+Macroeconomics coursework comparing OLS specifications for inflation forecasting across selected time periods.
 
-A collaborative empirical project comparing regression specifications for inflation forecasting across selected time periods.
+- [Notebook](inflation-forecasting.ipynb)
+- [Report](report.docx) and [appendix](appendix.pdf)
+- [Data](data/macroeconomic-data.xlsx)
 
-## Scope
+**Python · regression analysis · empirical macroeconomics**
 
-- Prepare macroeconomic observations for analysis.
-- Estimate OLS specifications and compare their behavior.
-- Present findings in a written report with supporting tables.
-
-The repository contains a Jupyter notebook, a Word report, a PDF appendix and an Excel data table. Start with the notebook for the estimation workflow and the report for the interpretation.
-
-**Methods:** OLS regression · empirical macroeconomics · comparative model analysis.
-
-Original assignment context and team attribution are preserved. The notebook requires the accompanying data and appropriate local paths; historical results have not been rerun as part of this documentation update.
+Collaborative project by Smeshkova, Tsisaruk and Pakholkova, 2024–2025. Adjust notebook data paths before running; the original report contains the experimental results.
